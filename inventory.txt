@@ -1,0 +1,7 @@
+1 Copy 50 100.00
+11 Book 15 500.00
+21 Sharpner 50 5.00
+31 Eraser 50 7.50
+41 Gluestick 50 50.00
+51 Stickynotes 50 35.00
+61 Pencil 100 8.00
